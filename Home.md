@@ -8,5 +8,5 @@ A játék az SDL2 fejlesztői könyvtárat használja, amely az alábbi forrás 
 A képernyő működéséhez szükséges fájlok telepítéséhez:
   * https://learn.adafruit.com/adafruit-pitft-28-inch-resistive-touchscreen-display-raspberry-pi/easy-install-2
 
-További információ
+További információ:
 [Elkészítés](https://github.com/LengyHELL/mems_project/wiki/Elk%C3%A9sz%C3%ADt%C3%A9s)
