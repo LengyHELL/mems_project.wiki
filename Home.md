@@ -9,4 +9,4 @@ A képernyő működéséhez szükséges fájlok telepítéséhez:
   * https://learn.adafruit.com/adafruit-pitft-28-inch-resistive-touchscreen-display-raspberry-pi/easy-install-2
 
 További információ
-[Elkészítés](https://duckduckgo.com)
+[Elkészítés](https://github.com/LengyHELL/mems_project/wiki/Elk%C3%A9sz%C3%ADt%C3%A9s)
