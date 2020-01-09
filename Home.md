@@ -7,3 +7,6 @@ A játék az SDL2 fejlesztői könyvtárat használja, amely az alábbi forrás 
 
 A képernyő működéséhez szükséges fájlok telepítéséhez:
   * https://learn.adafruit.com/adafruit-pitft-28-inch-resistive-touchscreen-display-raspberry-pi/easy-install-2
+
+További információ
+[Elkészítés](https://duckduckgo.com)
