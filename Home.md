@@ -18,6 +18,11 @@ Dokumentáció az elkészítés egyes lépéseiről.
 ## Az operációs rendszer előkészítése
 Az [operációs rendszer képfájljait](https://www.raspberrypi.org/downloads/raspbian/) a gyártó weboldaláról lehet beszerezni, amit egy ún. [balenaEtcher](https://www.balena.io/etcher/) alkalmazás segítségével tudunk a memóriakártyára írni. A telepítéshez segítséget nyújt az [útmutató](https://www.raspberrypi.org/documentation/installation/installing-images/README.md).
 
+## Az egyes hardverek csatlakoztatása
+![pi kapcsolási rajz](https://github.com/LengyHELL/mems_project/blob/master/pictures/pi_kapcs_rajz1.jpg)
+![töltő kapcsolási rajz](https://github.com/LengyHELL/mems_project/blob/master/pictures/chrg_kapcs_rajz1.jpg)
+
+
 ## Szükséges fájlok és csomagok beszerzése
 * fe
 * fe
