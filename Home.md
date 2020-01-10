@@ -1,5 +1,5 @@
 # Bevezető
-Ez egy projekt a Miktroelektromechanikai rendszerek órára.
+Ez egy projekt a Miktroelektromechanikai rendszerek (GKNB_INTM020) órára.
 A projektet Hingyi Martin (CGH096) és Lengyel Márk (LNXQYO) készítette.
 A projekt magába foglal egy raspberry pi alapú játékkonzolt, amelyen egy saját készítésű tetris játék játszható.
 
