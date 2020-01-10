@@ -9,6 +9,10 @@ További információ:
     * [Az egyes hardverek csatlakoztatása](#Az-egyes-hardverek-csatlakoztatása)
     * [Szükséges fájlok és csomagok beszerzése](#Szükséges-fájlok-és-csomagok-beszerzése)
     * [Rendszerfájlok módosítása](#Rendszerfájlok-módosítása)
+* [Használat](#Használat)
+    * [A főmenü elemei](#A-főmenü-elemei)
+    * [Statisztikák](#Statisztikák)
+    * [Játék kezdése](#Játék-kezdése)
 
 # Elkészítés
 Dokumentáció az elkészítés egyes lépéseiről.
@@ -135,8 +139,20 @@ A "boot" mappában lévő fájlok közül módosítanunk kell az alábbiakat:
     Ez a fájl már az operációs rendszer alapkönyvtárában található, a szkript (.bashrc) a konzol indításakor lefut, ezért a hozzáadott sor is futtatásra kerül a konzol indításakor. A fájlban (mainscript) szereplő parancsok a játék indítását, majd az abból való kilépés után a rendszer leállítását végzik.
 
 # Használat
-A konzolt az alján lévő kapcsoló segítségével tudjuk bekapcsolni, majd a bootolási folyamatok után egyből a játék főmenüje köszönt minket. A menük léptetéséhez a jobb oldalon található "fel", "le", "jobbra", "balra" gombokat lehet használni, a kiválasztást pedig a bal oldalon levő "kiválaszt" gombbal lehet elvégezni.
+A konzolt az alján lévő kapcsoló segítségével tudjuk bekapcsolni, majd a bootolási folyamatok után egyből a játék főmenüje köszönt minket. A menük léptetéséhez a jobb oldalon található "fel", "le", "jobbra", "balra" gombokat lehet használni, a kiválasztást pedig a bal oldalon levő "kiválaszt" gombbal lehet elvégezni. Kikapcsolás után a kapcsolót alaphelyzetbe kell állítani.
 
 ## A főmenü elemei
-A főmenüből érhető el a játék minden funkciója.
-* "Start"
+A főmenüből (Main menu) érhető el a játék minden funkciója.
+* "Continue" - a legutóbb megkezdett játék folytatása
+* "New game" - új játék indítása
+* "Statistics" - a játékos statisztikái
+* "Exit" - kilépés a játékból és a konzol leállítása
+
+## Statisztikák
+A statisztikák (Statistics) menüpont játékos által elért legnagyobb pontszámot, a játékkal töltött időt, a lejátszott játékok számát, és egyéb statisztikákat jelez.
+
+## Játék kezdése
+A menüpont (New game) kiválasztásával kezdetét veszi egy új játék. Az egyes elemeket a "jobbra", "balra" gombokkal lehetséges vízszintesen mozgatni. A "fel" gomb megnyomásával az alakzatokat lehet forgatni, a "le" gomb megnyomásával a függőleges sebességet lehet gyorsítani. Játék közben a kiválaszt gomb lenyomásával szüneteltetni lehet a játékot. Ilyenkor megjelenik egy szüneteltetési menü (Game paused).
+* "Resume" - visszatérés a játékhoz
+* "Restart" - a játék újrakezdése
+* "Exit to Main menu" - kilépés a főmenübe
