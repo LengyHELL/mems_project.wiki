@@ -147,12 +147,21 @@ A főmenüből (Main menu) érhető el a játék minden funkciója.
 * "New game" - új játék indítása
 * "Statistics" - a játékos statisztikái
 * "Exit" - kilépés a játékból és a konzol leállítása
+> ![főmenü](https://github.com/LengyHELL/mems_project/blob/master/pictures/scs1.png)
+>
+> A főmenü.
 
 ## Statisztikák
 A statisztikák (Statistics) menüpont játékos által elért legnagyobb pontszámot, a játékkal töltött időt, a lejátszott játékok számát, és egyéb statisztikákat jelez.
+> ![statisztikák](https://github.com/LengyHELL/mems_project/blob/master/pictures/scs2.png)
+>
+> Statisztikák menü.
 
 ## Játék kezdése
 A menüpont (New game) kiválasztásával kezdetét veszi egy új játék. Az egyes elemeket a "jobbra", "balra" gombokkal lehetséges vízszintesen mozgatni. A "fel" gomb megnyomásával az alakzatokat lehet forgatni, a "le" gomb megnyomásával a függőleges sebességet lehet gyorsítani. Játék közben a kiválaszt gomb lenyomásával szüneteltetni lehet a játékot. Ilyenkor megjelenik egy szüneteltetési menü (Game paused).
 * "Resume" - visszatérés a játékhoz
 * "Restart" - a játék újrakezdése
 * "Exit to Main menu" - kilépés a főmenübe
+> ![szünet menü](https://github.com/LengyHELL/mems_project/blob/master/pictures/scs3.png)
+>
+> Szüneteltetés menü.
