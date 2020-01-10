@@ -35,13 +35,13 @@ A képernyő működéséhez szükséges csomagokat a következő [útmutató](h
 
 A fájlok letöltése:
 
-        cd ~
-        wget https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/master/adafruit-pitft.sh
+    cd ~
+    wget https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/master/adafruit-pitft.sh
 
 A futtatáshoz szükséges engedélyek megadása és futtatás:
 
-        chmod +x adafruit-pitft.sh
-        sudo ./adafruit-pitft.sh
+    chmod +x adafruit-pitft.sh
+    sudo ./adafruit-pitft.sh
 
 A futtatás után megjelenik egy menü, itt először esetünkben az 1. opciót (2.8" resistive), a második esetben a 2.opciót, majd ezután a második kérdésre "Would you like the HDMI display to mirror to the PiTFT display?" válasszuk a "yes" opciót, mert szeretnénk a hdmi kimenetünket a képernyőre tükrözni.
 
@@ -49,61 +49,61 @@ A játék programjának a lefuttatásához szükség lesz az [SDL2](https://www.
 
 Az előző verziókat el kell távolítani, mert azok az [SDL2](https://www.libsdl.org/) asztali verziójához szükséges könyvtárak:
 
-        sudo apt-get remove -y --force-yes libsdl2-dev
-        sudo apt-get autoremove -y
-        # biztonsági másolat készítése
-        sudo mv /usr/lib/arm-linux-gnueabihf/libSDL2-2.0.so.0 /usr/lib/arm-linux-gnueabihf/libSDL2-2.0.so.0.backup
+    sudo apt-get remove -y --force-yes libsdl2-dev
+    sudo apt-get autoremove -y
+    # biztonsági másolat készítése
+    sudo mv /usr/lib/arm-linux-gnueabihf/libSDL2-2.0.so.0 /usr/lib/arm-linux-gnueabihf/libSDL2-2.0.so.0.backup
 
 Csomagok beszerzése a telepítéshez:
 
-        sudo apt-get install libfontconfig-dev qt5-default automake mercurial libtool libfreeimage-dev \
-          libopenal-dev libpango1.0-dev libsndfile-dev libudev-dev libtiff5-dev libwebp-dev libasound2-dev \
-          libaudio-dev libxrandr-dev libxcursor-dev libxi-dev libxinerama-dev libxss-dev libesd0-dev \
-          freeglut3-dev libmodplug-dev libsmpeg-dev libjpeg-dev
+    sudo apt-get install libfontconfig-dev qt5-default automake mercurial libtool libfreeimage-dev \
+      libopenal-dev libpango1.0-dev libsndfile-dev libudev-dev libtiff5-dev libwebp-dev libasound2-dev \
+      libaudio-dev libxrandr-dev libxcursor-dev libxi-dev libxinerama-dev libxss-dev libesd0-dev \
+      freeglut3-dev libmodplug-dev libsmpeg-dev libjpeg-dev
 
 Az [SDL2](https://www.libsdl.org/) telepítése (a letöltött fájlok a futtatás helyén lévő könyvtárba kerülnek):
 
-        hg clone https://hg.libsdl.org/SDL
-        cd SDL
-        ./autogen.sh
-        ./configure --disable-pulseaudio --disable-esd --disable-video-mir \
-          --disable-video-wayland --disable-video-opengl --host=arm-raspberry-linux-gnueabihf --prefix=/usr
-        make
-        sudo make install
+    hg clone https://hg.libsdl.org/SDL
+    cd SDL
+    ./autogen.sh
+    ./configure --disable-pulseaudio --disable-esd --disable-video-mir \
+      --disable-video-wayland --disable-video-opengl --host=arm-raspberry-linux-gnueabihf --prefix=/usr
+    make
+    sudo make install
 
 A kiegészítő könyvtárakat is letöltjük:
 
-        cd ..
-        wget http://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.2.tar.gz
-        wget http://www.libsdl.org/projects/SDL_mixer/release/SDL2_mixer-2.0.2.tar.gz
-        wget http://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.14.tar.gz
+    cd ..
+    wget http://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.2.tar.gz
+    wget http://www.libsdl.org/projects/SDL_mixer/release/SDL2_mixer-2.0.2.tar.gz
+    wget http://www.libsdl.org/projects/SDL_ttf/release/SDL2_ttf-2.0.14.tar.gz
 
-        tar zxvf SDL2_image-2.0.2.tar.gz
-        tar zxvf SDL2_mixer-2.0.2.tar.gz
-        tar zxvf SDL2_ttf-2.0.14.tar.gz
+    tar zxvf SDL2_image-2.0.2.tar.gz
+    tar zxvf SDL2_mixer-2.0.2.tar.gz
+    tar zxvf SDL2_ttf-2.0.14.tar.gz
 
 Majd felépítjük és telepjük:
 
-        cd SDL2_image-2.0.2 
-        ./autogen.sh 
-        ./configure --prefix=/usr
-        make 
-        sudo make install
-        cd ..
+    cd SDL2_image-2.0.2 
+    ./autogen.sh 
+    ./configure --prefix=/usr
+    make 
+    sudo make install
+    cd ..
 
-        cd SDL2_mixer-2.0.2 
-        ./autogen.sh 
-        ./configure --prefix=/usr
-        make 
-        sudo make install
-        cd ..
+    cd SDL2_mixer-2.0.2 
+    ./autogen.sh 
+    ./configure --prefix=/usr
+    make 
+    sudo make install
+    cd ..
 
-        cd SDL2_ttf-2.0.14
-        ./autogen.sh
-        ./configure --prefix=/usr
-        make
-        sudo make install
-        cd ..
+    cd SDL2_ttf-2.0.14
+    ./autogen.sh
+    ./configure --prefix=/usr
+    make
+    sudo make install
+    cd ..
 
 Ezek után a játék forráskódját átmásoljuk a memóriakártyára és a "tetris_pi/cmp_pi.sh" szkript futtatásával lefordítjuk a játékprogramot egy raspberry pi által futtatható alkalmazásra.
 
@@ -113,28 +113,28 @@ A gombok megfelelő működéséhez és a megfelelő működéshez szükség van
 A "boot" mappában lévő fájlok közül módosítanunk kell az alábbiakat:
 * cmdline.txt tartalmát a következőre:
 
-        console=serial0,115200 console=tty1 root=PARTUUID=6c586e13-02 rootfstype=ext4 elevator=deadline / 
-        fsck.repair=yes quiet rootwait logo.nologo
+      console=serial0,115200 console=tty1 root=PARTUUID=6c586e13-02 rootfstype=ext4 elevator=deadline / 
+      fsck.repair=yes quiet rootwait logo.nologo
 
     Ez a módosítás arra szolgál, hogy a raspberry indításakor ne jelenjen meg a sok szöveg és a raspberry logo.
 
 * config.txt -hez hozzáadni a következő sorokat
 
-        disable_splash=1
-        dtoverlay=pi3-disable-bt
-        dtoverlay=pi3-disable-wifi
+      disable_splash=1
+      dtoverlay=pi3-disable-bt
+      dtoverlay=pi3-disable-wifi
 
-        dtoverlay=gpio-key,gpio=21,active_low=1,label=GPIO_Enter,keycode=28
-        dtoverlay=gpio-key,gpio=12,active_low=1,label=GPIO_Up,keycode=103
-        dtoverlay=gpio-key,gpio=5,active_low=1,label=GPIO_Down,keycode=108
-        dtoverlay=gpio-key,gpio=27,active_low=1,label=GPIO_Left,keycode=105
-        dtoverlay=gpio-key,gpio=16,active_low=1,label=GPIO_Right,keycode=106
+      dtoverlay=gpio-key,gpio=21,active_low=1,label=GPIO_Enter,keycode=28
+      dtoverlay=gpio-key,gpio=12,active_low=1,label=GPIO_Up,keycode=103
+      dtoverlay=gpio-key,gpio=5,active_low=1,label=GPIO_Down,keycode=108
+      dtoverlay=gpio-key,gpio=27,active_low=1,label=GPIO_Left,keycode=105
+      dtoverlay=gpio-key,gpio=16,active_low=1,label=GPIO_Right,keycode=106
 
     A kódrészlet első fele a wifi és bluetooth hálózatok bekapcsoláskori autómatikus letiltását módosítja. A második részlet pedig a vezérlőgombok billentyűgombokra való leképezését teszi lehetővé.
 
 * .bashrc fájlhoz hozzáadni a következőt
 
-        ./mainscript
+      ./mainscript
 
     Ez a fájl már az operációs rendszer alapkönyvtárában található, a szkript (.bashrc) a konzol indításakor lefut, ezért a hozzáadott sor is futtatásra kerül a konzol indításakor. A fájlban (mainscript) szereplő parancsok a játék indítását, majd az abból való kilépés után a rendszer leállítását végzik.
 
